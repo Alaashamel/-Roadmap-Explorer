@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node (if you later add tooling)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Environment files (if added later)
+.env
+.env.*
+

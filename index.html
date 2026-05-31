@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap Explorer - Interactive Learning Paths</title>
+  <meta name="description" content="Discover, visualize, and track complete learning paths in technology. Interactive roadmaps for frontend, backend, MERN, DSA, and AI/ML.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Roadmap Explorer Home">
+        <span class="logo-icon">🗺</span>
+        <span>Roadmap Explorer</span>
+      </a>
+      <div class="nav-links" role="menubar">
+        <a href="index.html" class="active" role="menuitem">Home</a>
+        <a href="roadmap.html" role="menuitem">Roadmaps</a>
+        <a href="dashboard.html" role="menuitem">Dashboard</a>
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <span class="toggle-icon">☀️</span>
+          <span class="toggle-label">Light</span>
+        </button>
+      </div>
+      <button class="burger-menu" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" aria-label="Hero section">
+      <div class="floating-nodes" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-badge">✨ Interactive Learning Platform</div>
+        <h1 class="hero-title">Master Technology<br>One Step at a Time</h1>
+        <p class="hero-subtitle">Interactive roadmaps that guide you through complete learning paths. Track progress, build projects, and ace interviews.</p>
+        <div class="hero-actions">
+          <a href="roadmap.html" class="btn btn-primary">Explore Roadmaps →</a>
+          <a href="dashboard.html" class="btn btn-secondary">View Dashboard</a>
+        </div>
+        <div class="hero-search" role="search">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input type="search" placeholder="Search topics, tracks, or keywords..." aria-label="Search learning topics" autocomplete="off">
+          <div class="search-dropdown" role="listbox" aria-label="Search results"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section" aria-label="Featured learning roadmaps">
+      <div class="container">
+        <h2 class="section-title">📚 Learning Tracks</h2>
+        <p class="section-subtitle">Comprehensive roadmaps designed by experts to guide your learning journey</p>
+        <div class="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="trending-section" aria-label="Trending roadmaps">
+      <div class="container">
+        <h2 class="section-title">🔥 Trending Now</h2>
+        <p class="section-subtitle">Most popular learning paths this month</p>
+        <div class="trending-grid"></div>
+      </div>
+    </section>
+
+    <section class="categories-section" aria-label="Categories">
+      <div class="container">
+        <h2 class="section-title">📂 Browse by Category</h2>
+        <p class="section-subtitle">Find the perfect learning path for your goals</p>
+        <div class="categories-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
+        <a href="dashboard.html">Dashboard</a>
+      </div>
+      <p>&copy; 2026 Roadmap Explorer. Built with passion for lifelong learning.</p>
+    </div>
+  </footer>
+
+  <script src="js/roadmap-data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/bookmarks.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/roadmap-renderer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
