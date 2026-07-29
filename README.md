@@ -1,5 +1,8 @@
 # Roadmap Explorer
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Language](https://img.shields.io/badge/language-JavaScript-informational.svg) ![Last Commit](https://img.shields.io/github/last-commit/Alaashamel/-Roadmap-Explorer)
+
+
 Interactive learning roadmaps for frontend, backend, MERN, DSA, and AI/ML.
 
 ## Features
